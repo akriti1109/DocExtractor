@@ -1,0 +1,29 @@
+{
+  "name": "doc-value-extractor",
+  "version": "1.0.0",
+  "description": "TypeScript Node.js project to extract values from Word (.docx) files",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "extract": "tsx src/index.ts",
+    "test": "node --test dist/tests/**/*.test.js"
+  },
+  "keywords": [
+    "typescript",
+    "node",
+    "docx",
+    "extractor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mammoth": "^1.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

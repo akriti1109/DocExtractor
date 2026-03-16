@@ -1,0 +1,6 @@
+Name: Alex Doe
+Email: alex@example.com
+Phone: +1 555 123 4567
+Department: Product Engineering
+Skill: TypeScript
+Skill: Node.js
